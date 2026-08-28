@@ -15,3 +15,5 @@ DynamixelSync is a python module created to make it simpler to use the Dynamixel
 ## How to use
 
 For normal use simply place the file DynamixelSync.py in any desired location and then import it whereever you want to use it. You can also see the file example.py for a reference.
+
+A ROS2 package containing the module is available on the branch "ROS_PKG" along with an example file to see how to use it. See the readme in that branch for more information.
